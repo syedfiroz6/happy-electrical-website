@@ -1,5 +1,6 @@
 
 import Link from "next/link";
+import { sitePath } from "@/lib/site";
 import Image from "next/image";
 import {
   ArrowRight,
@@ -85,10 +86,10 @@ const industries = [
 ];
 
 const companyImages = [
-  { src: "/images/company/t1.jpeg", title: "Electrical equipment" },
-  { src: "/images/company/t2.jpeg", title: "Transformer-related work" },
-  { src: "/images/company/t3.jpeg", title: "Equipment handling" },
-  { src: "/images/company/t5.jpeg", title: "Company work" },
+  { src: sitePath("/images/company/t1.jpeg"), title: "Electrical equipment" },
+{ src: sitePath("/images/company/t2.jpeg"), title: "Transformer-related work" },
+{ src: sitePath("/images/company/t3.jpeg"), title: "Equipment handling" },
+{ src: sitePath("/images/company/t5.jpeg"), title: "Company work" },
 ];
 
 const strengths = [

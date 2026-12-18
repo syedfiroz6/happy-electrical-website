@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 
 import Reveal from "@/components/animations/Reveal";
+import { sitePath } from "@/lib/site";
 
 const productCategories = [
   {
@@ -25,7 +26,7 @@ const productCategories = [
     description:
       "Enquire about transformers and related electrical equipment. Share your application and available technical requirements so we can discuss suitable supply options.",
     icon: Zap,
-    image: "/images/company/t1.jpeg",
+    image: sitePath("/images/company/t1.jpeg"),
     imageAlt: "Transformer-related electrical equipment",
     tag: "Transformer Supply",
   },
@@ -35,7 +36,7 @@ const productCategories = [
     description:
       "Discuss cable and electrical component requirements for commercial, industrial and other electrical applications.",
     icon: Cable,
-    image: "/images/company/t2.jpeg",
+    image: sitePath("/images/company/t2.jpeg"),
     imageAlt: "Electrical equipment and components",
     tag: "Cables & Components",
   },
@@ -45,7 +46,7 @@ const productCategories = [
     description:
       "Enquire about electrical distribution equipment based on your installation, application and project requirements.",
     icon: PlugZap,
-    image: "/images/company/t3.jpeg",
+    image: sitePath("/images/company/t3.jpeg"),
     imageAlt: "Electrical distribution equipment",
     tag: "Distribution Equipment",
   },
@@ -55,7 +56,7 @@ const productCategories = [
     description:
       "Discuss electrical equipment requirements for industrial facilities, production environments and commercial operations.",
     icon: Factory,
-    image: "/images/company/t5.jpeg",
+    image: sitePath("/images/company/t5.jpeg"),
     imageAlt: "Industrial electrical work",
     tag: "Industrial Supply",
   },
@@ -65,7 +66,7 @@ const productCategories = [
     description:
       "Contact us for enquiries about electrical accessories, supporting components and other related supply requirements.",
     icon: Package,
-    image: "/images/company/t6.jpeg",
+    image: sitePath("/images/company/t6.jpeg"),
     imageAlt: "Electrical supply and equipment",
     tag: "Electrical Accessories",
   },
@@ -75,7 +76,7 @@ const productCategories = [
     description:
       "Discuss switchgear and electrical protection product requirements. Product specifications and availability are confirmed individually.",
     icon: ShieldCheck,
-    image: "/images/company/t7.jpeg",
+    image: sitePath("/images/company/t7.jpeg"),
     imageAlt: "Electrical equipment and supply work",
     tag: "Protection Equipment",
   },
@@ -168,7 +169,7 @@ export default function ProductsPage() {
           <Reveal direction="right" className="products-hero-visual">
             <div className="products-hero-image">
               <Image
-                src="/images/company/t10.jpeg"
+                src={sitePath("/images/company/t10.jpeg")}
                 alt="Electrical transformer equipment"
                 fill
                 priority
@@ -293,7 +294,7 @@ export default function ProductsPage() {
           <Reveal className="products-support-image-wrap">
             <div className="products-support-image">
               <Image
-                src="/images/company/t6.jpeg"
+                src={sitePath("/images/company/t6.jpeg")}
                 alt="Electrical equipment from company work collection"
                 fill
                 sizes="(max-width: 800px) 100vw, 45vw"

@@ -1,5 +1,6 @@
 
 import Image from "next/image";
+import { sitePath } from "@/lib/site";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -74,31 +75,31 @@ const applications = [
 
 const gallery = [
   {
-    src: "/images/company/t1.jpeg",
+    src: sitePath("/images/company/t1.jpeg"),
     alt: "Electrical transformer equipment",
     className: "about-gallery-large",
     number: "01",
   },
   {
-    src: "/images/company/t2.jpeg",
+    src: sitePath("/images/company/t2.jpeg"),
     alt: "Transformer-related electrical equipment",
     className: "",
     number: "02",
   },
   {
-    src: "/images/company/t3.jpeg",
+    src: sitePath("/images/company/t3.jpeg"),
     alt: "Electrical equipment",
     className: "",
     number: "03",
   },
   {
-    src: "/images/company/t5.jpeg",
+    src: sitePath("/images/company/t5.jpeg"),
     alt: "Electrical equipment at a work site",
     className: "",
     number: "04",
   },
   {
-    src: "/images/company/t6.jpeg",
+    src: sitePath("/images/company/t6.jpeg"),
     alt: "Transformer equipment and related work",
     className: "",
     number: "05",
@@ -191,7 +192,7 @@ export default function AboutPage() {
           <Reveal direction="right" className="about-hero-visual">
             <div className="about-hero-photo">
               <Image
-                src="/images/company/t10.jpeg"
+                src={sitePath("/images/company/t10.jpeg")}
                 alt="Transformer-related electrical equipment"
                 fill
                 priority
@@ -374,7 +375,7 @@ export default function AboutPage() {
               </span>
 
               <h2>
-                Equipment & 
+                Equipment &
                 <span> Work Photographs.</span>
               </h2>
             </div>

@@ -3,45 +3,46 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, ArrowRight } from "lucide-react";
 import Reveal from "@/components/animations/Reveal";
+import { sitePath } from "@/lib/site";
 
 const projectImages = [
   {
-    image: "/images/company/t1.jpeg",
+    image: sitePath("/images/company/t1.jpeg"),
     title: "Transformer Equipment",
     description: "Electrical transformer equipment from our company image collection.",
   },
   {
-    image: "/images/company/t2.jpeg",
+    image: sitePath("/images/company/t2.jpeg"),
     title: "Electrical Equipment",
     description: "Electrical equipment and product-related work.",
   },
   {
-    image: "/images/company/t3.jpeg",
+    image: sitePath("/images/company/t3.jpeg"),
     title: "Transformer Applications",
     description: "Transformer-related equipment and applications.",
   },
   {
-    image: "/images/company/t5.jpeg",
+    image: sitePath("/images/company/t5.jpeg"),
     title: "Equipment Supply",
     description: "Electrical equipment associated with supply requirements.",
   },
   {
-    image: "/images/company/t6.jpeg",
+    image: sitePath("/images/company/t6.jpeg"),
     title: "Electrical Products",
     description: "Electrical products and equipment.",
   },
   {
-    image: "/images/company/t7.jpeg",
+    image: sitePath("/images/company/t7.jpeg"),
     title: "Company Work",
     description: "A view from the Happy Electrical Corporation image collection.",
   },
   {
-    image: "/images/company/t8.jpeg",
+    image: sitePath("/images/company/t8.jpeg"),
     title: "Transformer Work",
     description: "Transformer-related company work.",
   },
   {
-    image: "/images/company/t10.jpeg",
+    image: sitePath("/images/company/t10.jpeg"),
     title: "Electrical Infrastructure",
     description: "Electrical equipment and infrastructure applications.",
   },
@@ -83,7 +84,7 @@ export default function ProjectsPage() {
           <Reveal direction="right" className="projects-hero-visual">
             <div className="projects-hero-image">
               <Image
-                src="/images/company/t10.jpeg"
+                src={sitePath("/images/company/t10.jpeg")}
                 alt="Electrical equipment from company photographs"
                 fill
                 priority

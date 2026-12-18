@@ -81,7 +81,7 @@ export default function Footer() {
 
         <div className="footer-bottom">
           <p>
-            © 2026 Happy Electrical Corporation
+            © 2026 Happy Electrical Corporation© 2026 Happy Electrical Corporation.
             All rights reserved.
           </p>
           <span>Electrical Products & Supply</span>

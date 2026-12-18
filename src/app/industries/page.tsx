@@ -1,6 +1,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { sitePath } from "@/lib/site";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -26,7 +27,7 @@ const industries = [
       "Transformer-related requirements",
     ],
     icon: Factory,
-    image: "/images/company/t1.jpeg",
+    image: sitePath("/images/company/t1.jpeg"),
     imageAlt: "Electrical transformer equipment",
   },
   {
@@ -40,7 +41,7 @@ const industries = [
       "Equipment and component enquiries",
     ],
     icon: Building2,
-    image: "/images/company/t2.jpeg",
+    image: sitePath("/images/company/t2.jpeg"),
     imageAlt: "Electrical equipment",
   },
   {
@@ -54,7 +55,7 @@ const industries = [
       "Supply coordination",
     ],
     icon: HardHat,
-    image: "/images/company/t3.jpeg",
+    image: sitePath("/images/company/t3.jpeg"),
     imageAlt: "Electrical equipment for projects",
   },
   {
@@ -68,7 +69,7 @@ const industries = [
       "Power distribution requirements",
     ],
     icon: Zap,
-    image: "/images/company/t5.jpeg",
+    image: sitePath("/images/company/t5.jpeg"),
     imageAlt: "Transformer-related equipment",
   },
   {
@@ -82,7 +83,7 @@ const industries = [
       "Project requirement discussions",
     ],
     icon: PlugZap,
-    image: "/images/company/t6.jpeg",
+    image: sitePath("/images/company/t6.jpeg"),
     imageAlt: "Electrical products and equipment",
   },
   {
@@ -96,7 +97,7 @@ const industries = [
       "Electrical supply coordination",
     ],
     icon: Network,
-    image: "/images/company/t10.jpeg",
+    image: sitePath("/images/company/t10.jpeg"),
     imageAlt: "Electrical distribution equipment",
   },
 ];
@@ -170,7 +171,7 @@ export default function IndustriesPage() {
           <Reveal direction="right" className="industries-hero-visual">
             <div className="industries-hero-image">
               <Image
-                src="/images/company/t7.jpeg"
+                src={sitePath("/images/company/t7.jpeg")}
                 alt="Electrical equipment and company work"
                 fill
                 priority
@@ -290,7 +291,7 @@ export default function IndustriesPage() {
           <Reveal className="industries-support-visual">
             <div className="industries-support-image">
               <Image
-                src="/images/company/t8.jpeg"
+                src={sitePath("/images/company/t8.jpeg")}
                 alt="Electrical equipment from company image collection"
                 fill
                 sizes="(max-width: 800px) 100vw, 45vw"
